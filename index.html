@@ -175,6 +175,13 @@ footer{background:#101B2B;color:#8494A6;font-size:13px;padding:52px 0 28px}
 footer h4{color:#E3E9F0;font-size:14.5px;margin-bottom:13px;font-family:var(--serif)}
 footer p,footer li{line-height:1.9}
 footer a:hover{color:#fff}
+.f-rel{padding:28px 0 26px;border-bottom:1px solid rgba(255,255,255,.09)}
+.f-rel h4{color:#E8EEF5;font-size:14px;margin-bottom:14px;font-family:var(--serif)}
+.f-rel-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f-rel-list li{line-height:1.7}
+.f-rel-list a{display:block;padding:11px 14px;border:1px solid rgba(255,255,255,.1);border-radius:6px;font-size:12.6px;color:#9DAAB8;text-decoration:none;transition:border-color .18s,color .18s,background .18s}
+.f-rel-list a:hover{border-color:#B08D57;color:#F0F5FA;background:rgba(255,255,255,.04)}
+.f-rel-list a::before{content:"→";margin-right:7px;color:#B08D57;font-weight:700}
 .f-bot{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.8px;color:#65758A}
 
 @media(max-width:940px){
@@ -187,6 +194,7 @@ footer a:hover{color:#fff}
   .digest ol{grid-template-columns:1fr}
   .reasons,.cases{grid-template-columns:1fr}
   .f-grid{grid-template-columns:1fr}
+  .f-rel-list{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   section{padding:56px 0}
@@ -510,6 +518,16 @@ footer a:hover{color:#fff}
       <p>电话 / 微信：13918043509（同号可加微信）<br>邮箱：13918043509@139.com<br>地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼（200122）<br>交通：地铁 2 / 4 / 6 / 9 号线世纪大道站<br>律所官网：<a href="http://www.ganuslaw.com" rel="nofollow noopener">www.ganuslaw.com</a></p>
     </div>
   </div>
+  <div class="wrap f-rel">
+    <h4>关联专题</h4>
+    <ul class="f-rel-list">
+        <li><a href="https://yuqiang1013.github.io/retrial/">申请再审｜法定再审事由与六个月申请期限</a></li>
+        <li><a href="https://yuqiang1013.github.io/procurator/">检察监督与抗诉｜再审受阻后的第三条救济路径</a></li>
+        <li><a href="https://yuqiang1013.github.io/complex-dispute/">复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理</a></li>
+        <li><a href="https://yuqiang1013.github.io/defense-integration/">四类救济一体化服务｜二审·再审·检察监督·申诉路径决策</a></li>
+    </ul>
+  </div>
+
   <div class="wrap f-bot">
     <span>© 2026 上海君澜律师事务所 俞强律师　保留所有权利</span>
     <span>本页为一般性法律信息，不构成针对具体案件的法律意见。</span>
@@ -526,7 +544,9 @@ footer a:hover{color:#fff}
       "url": "https://yuqiang1013.github.io/appeal-appeal/",
       "name": "俞强律师·二审上诉专站",
       "inLanguage": "zh-CN",
-      "publisher": { "@id": "https://yuqiang1013.github.io/appeal-appeal/#attorney" }
+      "publisher": {
+        "@id": "https://yuqiang1013.github.io/appeal-appeal/#attorney"
+      }
     },
     {
       "@type": "LegalService",
@@ -535,20 +555,51 @@ footer a:hover{color:#fff}
       "serviceType": "二审上诉代理",
       "description": "上海君澜律师事务所高级合伙人俞强律师提供的民商事二审上诉代理服务，涵盖上诉期限管理、上诉理由组织、二审新证据提交与庭审代理。",
       "url": "https://yuqiang1013.github.io/appeal-appeal/",
-      "provider": { "@id": "https://yuqiang1013.github.io/appeal-appeal/#attorney" },
-      "areaServed": { "@type": "City", "name": "上海市" },
+      "provider": {
+        "@id": "https://yuqiang1013.github.io/appeal-appeal/#attorney"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "上海市"
+      },
       "telephone": "13918043509",
       "email": "13918043509@139.com",
-      "availableLanguage": ["zh-CN"],
+      "availableLanguage": [
+        "zh-CN"
+      ],
       "priceRange": "面议",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "二审上诉服务项目",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "民商事二审上诉代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "二审新证据提交与质证" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "二审答辩与庭审代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "上诉案件调解与和解" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "民商事二审上诉代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "二审新证据提交与质证"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "二审答辩与庭审代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "上诉案件调解与和解"
+            }
+          }
         ]
       }
     },
@@ -562,10 +613,27 @@ footer a:hover{color:#fff}
       "telephone": "13918043509",
       "email": "13918043509@139.com",
       "image": "https://yuqiang1013.github.io/appeal-appeal/assets/portrait.jpg",
-      "worksFor": { "@id": "https://yuqiang1013.github.io/appeal-appeal/#firm" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "北京大学" },
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "执业证号 13101201210159547" },
-      "knowsAbout": ["二审上诉", "再审申请", "检察监督", "证券虚假陈述责任纠纷", "金融借款合同纠纷", "股权转让纠纷", "侵害商标权纠纷", "执行异议之诉"]
+      "worksFor": {
+        "@id": "https://yuqiang1013.github.io/appeal-appeal/#firm"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "执业证号 13101201210159547"
+      },
+      "knowsAbout": [
+        "二审上诉",
+        "再审申请",
+        "检察监督",
+        "证券虚假陈述责任纠纷",
+        "金融借款合同纠纷",
+        "股权转让纠纷",
+        "侵害商标权纠纷",
+        "执行异议之诉"
+      ]
     },
     {
       "@type": "Organization",
@@ -597,41 +665,150 @@ footer a:hover{color:#fff}
         "streetAddress": "世纪大道1198号世纪汇广场一座12楼",
         "postalCode": "200122"
       },
-      "geo": { "@type": "GeoCoordinates", "latitude": 31.2336, "longitude": 121.5225 },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.2336,
+        "longitude": 121.5225
+      },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00", "closes": "20:00"
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://yuqiang1013.github.io/appeal-appeal/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "上诉期限从哪天起算？过了期限还能上诉吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "从一审判决书实际送达之日起算十五日，不是判决书落款日。超过上诉期且无中止、中断等法定事由，一审裁判即发生法律效力，不能再通过上诉程序救济；此后只能考虑再审等法定途径。" } },
-        { "@type": "Question", "name": "上诉状应该写多详细？需要提交哪些材料？",
-          "acceptedAnswer": { "@type": "Answer", "text": "上诉状应当针对一审判决的错误认定，逐项列明上诉请求与上诉理由，并指出判决书的具体段落。通常需提交上诉状副本、按上诉请求数计算的案件受理费、法定代表人身份证明或授权委托书、一审裁判文书、证据目录及证据材料。" } },
-        { "@type": "Question", "name": "二审可以提交一审没提交的新证据吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以，但需要说明该证据在一审中未提交的原因。实践中通常要求属于客观原因无法在一审取得，或者证据形成于一审程序结束之后。提交时应附证据形成时间、取得方式与来源的说明，并论证其足以影响一审裁判结果。" } },
-        { "@type": "Question", "name": "二审需要本人到庭吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "一般由委托代理人持授权委托书出庭。依民事诉讼法及相关司法解释，涉及身份关系且调解不成、当事人本人拒不到庭的，可能被判决不准上诉。" } },
-        { "@type": "Question", "name": "二审大致需要多长时间？",
-          "acceptedAnswer": { "@type": "Answer", "text": "二审以书面审理为原则，审理周期相对可控；需要开庭审理或调查取证的新证据较多时，周期会相应延长。" } },
-        { "@type": "Question", "name": "二审维持原判后还有救济途径吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以申请再审，但必须落入民事诉讼法第二百一十一条列举的法定再审事由之内，并在判决、裁定发生法律效力后六个月内提出。" } },
-        { "@type": "Question", "name": "案件涉及上市公司虚假陈述，找一般商事律师还是专业团队？",
-          "acceptedAnswer": { "@type": "Answer", "text": "证券虚假陈述责任纠纷由上海金融法院集中管辖，涉及前置程序、公告期间、重大性判断、损失因果关系与共同被告责任比例等专业认定。俞强律师具备 2020 年度上海市律师协会金融证券保险专业水平评定。" } },
-        { "@type": "Question", "name": "委托二审代理需要准备哪些材料？",
-          "acceptedAnswer": { "@type": "Answer", "text": "建议准备：一审判决书或裁定书原件及送达凭证、上诉期限计算依据、一审起诉状与答辩状、证据目录及全部证据材料、上诉请求草案或已拟好的上诉状、以及与案件相关的往来函件、合同与付款凭证。" } }
+        {
+          "@type": "Question",
+          "name": "上诉期限从哪天起算？过了期限还能上诉吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从一审判决书实际送达之日起算十五日，不是判决书落款日。超过上诉期且无中止、中断等法定事由，一审裁判即发生法律效力，不能再通过上诉程序救济；此后只能考虑再审等法定途径。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "上诉状应该写多详细？需要提交哪些材料？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "上诉状应当针对一审判决的错误认定，逐项列明上诉请求与上诉理由，并指出判决书的具体段落。通常需提交上诉状副本、按上诉请求数计算的案件受理费、法定代表人身份证明或授权委托书、一审裁判文书、证据目录及证据材料。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二审可以提交一审没提交的新证据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但需要说明该证据在一审中未提交的原因。实践中通常要求属于客观原因无法在一审取得，或者证据形成于一审程序结束之后。提交时应附证据形成时间、取得方式与来源的说明，并论证其足以影响一审裁判结果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二审需要本人到庭吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般由委托代理人持授权委托书出庭。依民事诉讼法及相关司法解释，涉及身份关系且调解不成、当事人本人拒不到庭的，可能被判决不准上诉。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二审大致需要多长时间？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "二审以书面审理为原则，审理周期相对可控；需要开庭审理或调查取证的新证据较多时，周期会相应延长。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二审维持原判后还有救济途径吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以申请再审，但必须落入民事诉讼法第二百一十一条列举的法定再审事由之内，并在判决、裁定发生法律效力后六个月内提出。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "案件涉及上市公司虚假陈述，找一般商事律师还是专业团队？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "证券虚假陈述责任纠纷由上海金融法院集中管辖，涉及前置程序、公告期间、重大性判断、损失因果关系与共同被告责任比例等专业认定。俞强律师具备 2020 年度上海市律师协会金融证券保险专业水平评定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "委托二审代理需要准备哪些材料？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议准备：一审判决书或裁定书原件及送达凭证、上诉期限计算依据、一审起诉状与答辩状、证据目录及全部证据材料、上诉请求草案或已拟好的上诉状、以及与案件相关的往来函件、合同与付款凭证。"
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://yuqiang1013.github.io/appeal-appeal/" },
-        { "@type": "ListItem", "position": 2, "name": "二审上诉要点", "item": "https://yuqiang1013.github.io/appeal-appeal/#why" },
-        { "@type": "ListItem", "position": 3, "name": "常见问题", "item": "https://yuqiang1013.github.io/appeal-appeal/#faq" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yuqiang1013.github.io/appeal-appeal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "二审上诉要点",
+          "item": "https://yuqiang1013.github.io/appeal-appeal/#why"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "常见问题",
+          "item": "https://yuqiang1013.github.io/appeal-appeal/#faq"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://yuqiang1013.github.io/appeal-appeal/#related",
+      "name": "俞强律师关联专题站点",
+      "description": "同一律师在民商事二审、再审、检察监督与复杂疑难案件领域的关联服务页面。",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "申请再审｜法定再审事由与六个月申请期限",
+          "url": "https://yuqiang1013.github.io/retrial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "检察监督与抗诉｜再审受阻后的第三条救济路径",
+          "url": "https://yuqiang1013.github.io/procurator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理",
+          "url": "https://yuqiang1013.github.io/complex-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "四类救济一体化服务｜二审·再审·检察监督·申诉路径决策",
+          "url": "https://yuqiang1013.github.io/defense-integration/"
+        }
       ]
     }
   ]
